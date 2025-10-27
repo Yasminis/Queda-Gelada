@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/estado_jogo.js"></script>
+    <title> Quiz - Queda Gelada</title>
+</head>
+
+<body>
+
+
+
+    <div id="estado-jogo">
+        <div class="timer">00:00</div>
+
+        <div class="vidas">
+            <img id="vida1" src="img/sorvete_rosa.png" width="30">
+            <img id="vida2" src="img/sorvete_rosa.png" width="30">
+            <img id="vida3" src="img/sorvete_rosa.png" width="30">
+        </div>
+    </div>
+
+    <div id="tela-inicial-quiz">
+        <div class="mensagem-inicial">
+            Bem-vindo ao Quiz!<br>
+            Acerte pelo menos 3 questões para recuperar uma vida.<br>
+            Prepare-se para começar!
+        </div>
+    </div>
+
+    <div class="conteudo">
+
+        <div class="pergunta-container">
+            <p id="pergunta"></p>
+        </div>
+        
+        <div class="alternativas-container">
+            <button class="alternativa"></button>
+            <button class="alternativa"></button>
+            <button class="alternativa"></button>
+            <button class="alternativa"></button>
+        </div>
+
+        <button id="proxima" style="display: none;">Próxima</button>
+
+    <div id="resultado" style="display: none;">
+        <h1>Fim do Quiz!</h1>
+        
+        <div id="mensagem-final-quiz">
+            <p id="texto-resultado"></p> 
+            <button id="btn-redirecionamento" class="botao-opcao"></button>
+        </div>
+
+    </div>
+
+    <script src="js/questoes.js"></script>
+
+
+    <script>
+        // Chama para iniciar o cronômetro assim que a página carregar
+        iniciarCronometro();
+    </script>
+
+</body>
+
+</html>

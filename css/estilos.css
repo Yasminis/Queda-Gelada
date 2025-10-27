@@ -1,0 +1,448 @@
+/* FONTE */
+@font-face {
+    font-family: 'Pixelify Sans'; /* nome que você vai usar no CSS */
+    src: url('../fonte/PixelifySans-VariableFont_wght.ttf') format('truetype');
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: 'Pixelify Sans', sans-serif;
+
+}
+
+body {
+  background-color: #fff6eb;
+}
+
+/* TITULO PARA A DIRETA*/
+
+.titulo_direita {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 17em;
+  height: auto;
+  padding: 2em;
+}
+
+/* TELA DE ABERTURA*/
+
+#tela_inicio {
+  background-color: #000;
+  padding-bottom: 5em;
+  height: 100vh;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#tela_inicio img {
+  margin-bottom: 3em;
+}
+
+/* TELA DE INICIO/JOGAR*/
+
+#jogar {
+  margin-top: 3em;
+  margin-right: 7em;
+  background-image: url("/img/botao_jogar.png");
+  background-size: cover;
+  background-position: center;
+  width: 25em;
+  height: 8em;
+  border: none;
+  border-radius: 1.2em;
+  cursor: pointer;
+}
+
+#logar {
+  margin-top: 3em;
+  margin-right: 7em;
+  background-image: url("/img/botao_login.png");
+  background-size: cover;
+  background-position: center;
+  width: 25em;
+  height: 8em;
+  border: none;
+  border-radius: 1.2em;
+  cursor: pointer;
+}
+
+.menus {
+  padding-bottom: 5em;
+  height: 100vh;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* TELA DE LOGIN*/
+
+.forms {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 10em;
+}
+
+form {
+  font-size: 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+input {
+  background-color: #fff6eb;
+  border: 2px #c4274d solid;
+  border-radius: 0.5em;
+  width: 20em;
+  font-size: 0.8em;
+  padding: 0.3em;
+  margin: 0.7em;
+}
+
+button {
+  margin-top: 0.8em;
+  margin-right: 7em;
+  font-size: 0.8em;
+  font-weight: 500;
+  padding: 0.4em;
+  border: 2px #798f13 solid;
+  border-radius: 0.5em;
+  background-color: #eeff9f;
+  width: 8em;
+}
+
+/*QUIZ*/
+
+.conteudo {
+  font-family:'Courier New', Courier, monospace;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 55em;
+  margin: auto;
+  margin-top: 7em;
+  position: relative;
+  padding-bottom: 5em;
+}
+
+.pergunta-container {
+    font-family:'Courier New', Courier, monospace;
+  background-color: #f3cdd4;
+  border: 2px solid #eb8d99;
+  padding: 3em 5.5em;
+  margin-bottom: 2em;
+  border-radius: 1.5em;
+  text-align: center;
+  width: 100%;
+}
+
+.pergunta-container p {
+  font-size: 1.5em;
+  margin: 0;
+}
+
+.alternativas-container {
+    font-family:'Courier New', Courier, monospace;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  margin-bottom: 1em;
+  padding: 0.5em;
+  width: 100%;
+}
+
+.alternativa {
+  background-color: #f3cdd4;
+  border: 2px solid #eb8d99;
+  padding: 1em 1.5em;
+  border-radius: 1em;
+  text-align: center;
+  font-size: 1.2em;
+  width: 100%; /* Ocupa a largura total da célula do grid */
+  box-sizing: border-box; /* Essencial para o layout */
+  white-space: normal; /* Permite que o texto quebre linhas */
+  word-wrap: break-word; /* Força a quebra de palavras longas */
+  min-height: 50px; /* Ajuda a manter uma altura mínima */
+}
+
+.alternativa:hover {
+  background-color: #eb8d99;
+}
+
+.alternativa.correto {
+  background-color: #5a8d4d; /* Verde */
+  color: white;
+}
+
+.alternativa.incorreto {
+  background-color: #eb8d99; /* Vermelho/Rosa */
+  color: white;
+
+}
+
+#proxima {
+  background-color: #eeff9f;
+  border: 2px solid #5a8d4d;
+  padding: 0.8em 2em;
+  border-radius: 1em;
+  margin: 1em 0;
+  font-size: 1.2em;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+#tela-inicial-quiz {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,1); /* escurece o fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* garante que fique acima de tudo */
+}
+
+.mensagem-inicial {
+    background-color: #f3cdd4;
+    padding: 4em 3em;
+    border-radius: 1.5em;
+    font-size: 1.5em;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    max-width: 80%;
+    line-height: 1.7em;
+    opacity: 3;
+    transition: opacity 1s ease;
+}
+
+/* Estilo para a mensagem e botão final do Quiz */
+#mensagem-final-quiz {
+    margin-top: 2em;
+    padding: 1em;
+}
+
+#resultado {
+    /* Estilo de caixa rosa igual ao da pergunta */
+    background-color: #f3cdd4; 
+    border: 2px solid #eb8d99; 
+    border-radius: 1.5em;
+    padding: 3em 5.5em; 
+    
+    /* Para que ocupe o espaço corretamente */
+    width: 100%; 
+    box-sizing: border-box; 
+    
+    /* Centraliza o texto (importante para o H1 e P) */
+    text-align: center;
+}
+
+/* Garante um espaçamento do novo H1 */
+#resultado h1 {
+    margin-top: 0;
+    margin-bottom: 1em; /* Espaço após o título */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    font-size: 3em;
+}
+
+#texto-resultado {
+    font-size: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+#btn-redirecionamento {
+    font-size: 1.4em;
+    padding: 1em;
+    width: 10em;
+    border-radius: 0.7em;
+    cursor: pointer;
+    margin-right: 0 !important; /* Anula margens que podem ter sido herdadas */
+    margin: auto;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Garante que o estilo de cor de acerto e erro se aplique ao botão */
+#btn-redirecionamento.correto {
+    background-color: #518644; 
+    color: white;
+    border: 2px solid #3d6632;
+}
+
+#btn-redirecionamento.correto:hover {
+    background-color: #5a8d4d; 
+    color: white;
+    border: 2px solid #3d6632;
+}
+
+#btn-redirecionamento.incorreto {
+    background-color: #eb8d99;
+    color: white;
+    border: 2px solid #c4274d;
+}
+
+#btn-redirecionamento.incorreto:hover {
+    background-color: #da7582;
+    color: white;
+    border: 2px solid #c4274d;
+}
+
+
+/* TELA RECUPERAR VIDA */
+
+#titulo-game {
+    font-size: 5em; 
+    text-align: center;
+    margin-bottom: 1em; 
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+
+/* RANKING */
+
+/* Estilo geral da lista */
+.ranking-lista-container {
+    width: 90%;
+    max-width: 450px; /* Largura máxima para centralizar */
+    margin: 20px auto;
+    padding: 10px;
+}
+
+/* Lista */
+#lista-ranking {
+    list-style: none; /* Remove bolinhas/números padrão */
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden; /* Ajuda a conter o fundo dos itens */
+}
+
+/* Item individual da lista */
+.item-ranking {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+/* Fundo alternado para as linhas */
+#lista-ranking li:nth-child(odd) {
+    background-color: #f3cdd4; /* Rosa Claro (Fundo Impar) */
+    border: 1px solid #eb8d99;
+}
+
+#lista-ranking li:nth-child(even) {
+    background-color: #e4f7c2; /* Verde Claro (Fundo Par - Adapte a cor) */
+    border: 1px solid #d4ebaf;
+}
+
+/* DESTAQUE DO JOGADOR LOGADO (Chave para a persistência visual) */
+.jogador-logado-destaque {
+    /* Exemplo: Borda mais forte para destacar */
+    border: 3px solid #ff004c !important; 
+    transform: scale(1.02); /* Leve aumento */
+    transition: all 0.2s;
+}
+
+/* Estilos de texto */
+.item-ranking .posicao {
+    width: 20%;
+}
+.item-ranking .nome {
+    width: 50%;
+    text-align: left;
+}
+.item-ranking .tempo {
+    width: 30%;
+    text-align: right;
+}
+
+/* TEMPO e ESTADO JOGO*/
+
+.timer {
+  background-color: #eeff9f;
+  border: 0.15em solid #5a8d4d;
+  padding: 0.5em 1em;
+  border-radius: 0.8em;
+  font-size: 1.5em;
+  position: absolute;
+  top: 1.2em;
+  right: 1.5em;
+}
+
+#estado-jogo {
+    /* Garante que ele fique acima de tudo */
+    position: fixed; /* Fixa na tela, independente da rolagem */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; /* MUITO IMPORTANTE: permite clicar através dele */
+    z-index: 50; /* Menor que antes para permitir sorvetes aparecerem */
+}
+
+/* Os elementos internos (timer e vidas) já têm position: absolute, 
+   o que funciona bem dentro do pai position: fixed */
+
+.timer {
+  /* ... (Seu estilo original) ... */
+  position: absolute; /* Deve ser absoluto em relação ao #estado_jogo */
+  top: 1.2em; /* Posição no topo da tela */
+  right: 1.5em; /* Posição à direita da tela */
+  pointer-events: auto; /* Permite que o mouse interaja com o timer se precisar */
+}
+
+.vidas {
+  position: absolute;
+  top: 1.2em;
+  left: 1.5em;
+  pointer-events: auto;
+}
+.vidas img {
+  /* Estilo para as imagens de vida */
+  width: 75px;
+}
+
+
+/* PIXElS */
+
+.pixel-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* Essa caixa não atrapalha se você clicar ou passar o mouse */
+  z-index: -1; /* Fica atrás de tudo que está na página */
+  overflow: hidden; /* Esconde os quadradinhos que saem da tela */
+}
+
+/* Essa parte é o jeito que os quadradinhos vão parecer */
+.pixel {
+  position: absolute; /* Pode ser colocado em qualquer lugar dentro da tela */
+  opacity: 0.75; /* Eles são um pouco transparentes, para ficar mais bonito */
+  border-radius: 6px;
+  animation: float linear forwards; /* Faz eles se mexerem e sumirem (vai explicar depois) */
+}
+
+/* Aqui é o movimento que os quadradinhos vão fazer */
+@keyframes float {
+  to {
+    /* Eles vão se mover para um lugar que a gente vai dizer depois no javascript */
+    transform: translate(var(--dx), var(--dy));
+    /* E vão ficar cada vez mais transparentes até sumirem */
+    opacity: 0;
+  }
+}

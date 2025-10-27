@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Entrar - Queda Gelada</title>
+</head>
+
+<body>
+
+    <img src="img/titulo2.png" alt="Título Queda Gelada" class="titulo_direita">
+
+    <div class="forms">
+
+        <form action="" method="post" onsubmit="return cadastrarDados(event)">
+            <label>
+                Username:
+                <input type="text" name="username" id="username">
+            </label>
+
+            <label>
+                E-mail:
+                <input type="email" name="email" id="email">
+            </label>
+
+            <label>
+                Senha:
+                <input type="password" name="senha" id="senha">
+            </label>
+
+            <button type="submit">Entrar</button>
+        </form>
+
+    </div>
+
+    <div class="pixel-container"></div>
+
+    <script src="js/pixels.js"></script>
+
+    <script>
+
+        function cadastrarDados(event) {
+            event.preventDefault();
+
+            const username = document.getElementById("username").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const senha = document.getElementById("senha").value;
+
+            if (!username || !email || !senha) {
+                alert("Por favor, preencha todos os campos.");
+                return false;
+            }
+
+            if (senha.length < 6) {
+                alert("A senha deve ter pelo menos 6 caracteres.");
+                return false;
+            }
+
+
+            //Recupera os usuários salvos no localStorage, ou cria objeto vazio se não existir
+            let usuarios = JSON.parse(localStorage.getItem("usuarios")) || {};
+
+            //Se o e-mail já existe → login
+            if (usuarios[email]) {
+                if (usuarios[email].senha === senha) {
+                alert(`Bem-vindo de volta, ${usuarios[email].username}!`);
+                } else {
+                alert("Senha incorreta!");
+                return false; // senha errada → cancela login
+                }
+            } else {
+                // Novo usuário → cadastro
+                usuarios[email] = {
+                username: username,
+                email: email,
+                senha: senha,
+                melhorTempo: null // ainda não jogou
+                };
+                alert(`Conta criada! Bem-vindo, ${username}!`);
+            }
+
+            //Atualiza o localStorage com todos os usuários
+            localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+            //Salva o e-mail do usuário logado para referência no jogo
+            localStorage.setItem("usuarioLogado", email);
+
+            //Redireciona para a tela do jogo
+            window.location.href = "jogar.html";
+            return true;
+        }
+
+    </script>
+
+</body>
+
+</html>

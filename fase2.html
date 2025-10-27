@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/fase2.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/estado_jogo.js"></script>
+    <title>Fase 2 - Queda Gelada</title>
+</head>
+
+<body>
+    <div id="estado-jogo">
+        <div class="timer">00:00</div>
+
+        <div class="vidas">
+            <img id="vida1" src="img/sorvete_rosa.png">
+            <img id="vida2" src="img/sorvete_rosa.png">
+            <img id="vida3" src="img/sorvete_rosa.png">
+        </div>
+    </div>
+
+    <div id="areaJogo">
+        <img id="cenario" src="img/fase2_cenario.png" alt="Máquina de sorvete" usemap="#mapa-cenario2">
+        <map name="mapa-cenario2">
+            <area shape="rect" coords="165,0,1115,590" href="#" alt="Área de Jogo">
+        </map>
+
+        <div id="bolasSorvete">
+            <div id="sorveteRecolhido">
+
+            </div>
+
+            <div id="sorveteDerrubado">
+
+            </div>
+        </div>
+        <img id="alavanca" src="img/alavanca_desligada.png" alt="Alavanca da máquina de sorvete">
+        <img id="casquinha" src="img/casquinha.png" alt="Casquinha de sorvete">
+    </div>
+
+    <script src="js/fase2.js"></script>
+
+</body>
+</html>

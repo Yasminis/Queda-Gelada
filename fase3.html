@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/fase3.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/estado_jogo.js"></script>
+    <title>Fase 3 - Queda Gelada</title>
+</head>
+
+<body>
+    <div id="estado-jogo">
+        <div class="timer">00:00</div>
+
+        <div class="vidas">
+            <img id="vida1" src="img/sorvete_rosa.png">
+            <img id="vida2" src="img/sorvete_rosa.png">
+            <img id="vida3" src="img/sorvete_rosa.png">
+        </div>
+    </div>
+
+    <div id="areaJogo">
+        <img id="cenario" src="img/fase3_cenario.png" alt="Céu azul pixelado" usemap="#mapa-cenario3">
+
+        <map name="mapa-cenario3">
+            <area shape="rect" coords="45,0,1232,590" href="#" alt="Área de Jogo">
+        </map>
+        <div id="sorvetes">
+           
+        </div>
+
+        <div id="cestaContainer">
+            <img id="cestatras" src="img/cesta_tras.png" alt="Parte de trás de uma cesta para pegar sorvetes">
+            <div id="sorvetesCapturados"></div>
+            <img id="cestafrente" src="img/cesta_frente.png" alt="Parte da frente de uma cesta para pegar sorvetes">
+        </div>
+
+        <div id="instrucoes">
+            Use ← → ou A D para mover a cesta
+        </div>
+
+    </div>
+
+    <script src="js/fase3.js"></script>
+
+</body>
+</html>

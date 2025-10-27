@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Jogar - Queda Gelada</title>
+</head>
+
+<body>
+
+    <div class="menus">
+        <img src="img/titulo2.png" alt="">
+        <button onclick="iniciarNovoJogo()" id="jogar"></button>
+    </div>
+
+    <div class="pixel-container"></div>
+
+    <script src="js/pixels.js"></script>
+   
+    <script>
+
+        function iniciarNovoJogo() {
+            // 1. Limpa o estado anterior
+            localStorage.removeItem("estadoJogo"); 
+            
+            // 2. Redireciona para o início do jogo
+            window.location.href = "fase1.html";
+        }
+
+    </script>
+    
+</body>
+
+</html>

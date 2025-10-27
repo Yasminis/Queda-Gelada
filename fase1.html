@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/fase1.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/estado_jogo.js"></script>
+    <title>Fase 1 - Queda Gelada</title>
+</head>
+
+<body>
+
+    <div id="estado-jogo">
+        <div class="timer">00:00</div>
+
+        <div class="vidas">
+            <img id="vida1" src="img/vida1.png">
+            <img id="vida2" src="img/vida1.png">
+            <img id="vida3" src="img/vida1.png">
+        </div>
+    </div>
+
+    <div id="areaJogo">
+
+        <img id="cenario" src="img/fase1_cenario.png" alt="Rua vista de cima" usemap="#mapa-cenario1">
+        <map name="mapa-cenario1">
+            <area shape="rect" coords="285,0,995,590" href="#" alt="Área de Jogo">
+        </map>
+
+        <div class="casasContainer">
+            <!-- duas cópias para loop contínuo (esquerda) -->
+            <img class="casa casa-left" id="casasEsquerda_1" src="img/casas1.png" alt="Casas esquerda 1">
+            <img class="casa casa-left" id="casasEsquerda_2" src="img/casas2.png" alt="Casas esquerda 2">
+            <!-- duas cópias para loop contínuo (direita) -->
+            <img class="casa casa-right" id="casasDireita_1" src="img/casas3.png" alt="Casas direita 1">
+            <img class="casa casa-right" id="casasDireita_2" src="img/casas4.png" alt="Casas direita 2">
+        </div>
+
+        <div class="decoracoes">
+            <img id="placa" src="img/placa.png" alt="Placa de transito vermelha">
+            <img id="hidrante" src="img/hidrante.png" alt="Hidrante vermelho">
+        </div>
+
+        <div id="obstaculos"></div>
+        
+        <img id="caminhao" src="img/caminhao_topview.png" alt="Caminhão de sorvete visto de cima">
+
+    </div>
+
+    <script src="js/fase1.js"></script>
+</body>
+</html>

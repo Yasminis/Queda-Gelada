@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/estado_jogo.js"></script>
+    <title> Escolher: recuperar vida ou jogar novamente - Queda Gelada</title>
+</head>
+
+<body>
+
+    <div class="menus">
+        <img src="img/titulo2.png" alt="Título Queda Gelada" class="titulo_direita">
+
+        <h1 id="titulo-game">Suas vidas acabaram</h1>
+
+        <div>
+            
+            <button onclick="irQuiz()" id="btn-quiz">Recuperar Vida</button>
+
+            <button onclick="irRanking()" id="btn-recomecar">Ver Ranking</button>
+
+            <button onclick="irJogarNovamente()" id="btn-recomecar"> Jogar Novamente</button>
+            
+        </div>
+    </div>
+
+    <div class="pixel-container"></div>
+
+    <script src="js/pixels.js"></script>
+   
+    <script>
+
+        function irQuiz(){
+            window.location.href = "quiz.html";
+        }
+
+        function irRanking(){
+           window.location.href = "ranking.html";
+        }
+
+        function irJogarNovamente(){
+           window.location.href = "jogar.html";
+        }
+
+    </script>
+    
+</body>
+
+</html>
